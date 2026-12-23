@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core theme colors (also read by styles.xml). Full v0.2.1 palette lives in Ui.java. -->
+    <color name="bg">#0A0C0F</color>
+    <color name="accent">#FF6A3D</color>
+    <color name="icon_background">#0B0E12</color>
+</resources>

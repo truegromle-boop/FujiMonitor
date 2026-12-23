@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.22.1)
+project(fuji_readtest C)
+add_subdirectory(../app/src/main/cpp bridge)
+set_property(TARGET fujimonitor PROPERTY SOURCES "${CMAKE_CURRENT_SOURCE_DIR}/read_bridge.c")
+target_link_options(fujimonitor PRIVATE "-Wl,--version-script=${CMAKE_CURRENT_SOURCE_DIR}/readonly.map")
+set_property(TARGET fujimonitor APPEND PROPERTY LINK_DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/readonly.map")

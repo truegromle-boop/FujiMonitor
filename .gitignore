@@ -1,0 +1,13 @@
+.gradle/
+build/
+app/build/
+autotest/build/
+readtest/build/
+**/.cxx/
+.idea/
+*.iml
+local.properties
+__pycache__/
+*.pyc
+research/lens/**/*.bin
+research/lens/**/*.verify

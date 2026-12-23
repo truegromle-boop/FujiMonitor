@@ -1,0 +1,31 @@
+{
+  global:
+    Java_com_fujimonitor_app_Native_cancelMovieTest;
+    Java_com_fujimonitor_app_Native_connect;
+    Java_com_fujimonitor_app_Native_getCameraName;
+    Java_com_fujimonitor_app_Native_afReadPoint;
+    Java_com_fujimonitor_app_Native_afMovePoint;
+    Java_com_fujimonitor_app_Native_prepareMovieTest;
+    Java_com_fujimonitor_app_Native_repeatSuite;
+    Java_com_fujimonitor_app_Native_testMovieStart;
+    Java_com_fujimonitor_app_Native_testMovieRead;
+    Java_com_fujimonitor_app_Native_testMovieMove;
+    Java_com_fujimonitor_app_Native_restoreAfterMovie;
+    Java_com_fujimonitor_app_Native_testMovieFrame;
+    Java_com_fujimonitor_app_Native_testMovieStop;
+    Java_com_fujimonitor_app_Native_getRemoteVersion;
+    Java_com_fujimonitor_app_Native_getCameraState;
+    Java_com_fujimonitor_app_Native_startLiveview;
+    Java_com_fujimonitor_app_Native_cachedSettingsPayload;
+    Java_com_fujimonitor_app_Native_readFrame;
+    Java_com_fujimonitor_app_Native_getLastReadError;
+    Java_com_fujimonitor_app_Native_galleryHandles;
+    Java_com_fujimonitor_app_Native_galleryInfo;
+    Java_com_fujimonitor_app_Native_galleryThumb;
+    Java_com_fujimonitor_app_Native_nativeAbort;
+    Java_com_fujimonitor_app_Native_disconnect;
+    Java_com_fujimonitor_app_Native_readMemory;
+    Java_com_fujimonitor_app_Native_readCapabilities;
+    Java_com_fujimonitor_app_Native_readAllSettings;
+  local: *;
+};
